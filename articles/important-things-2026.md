@@ -3,7 +3,7 @@ title: "AI時代においても大事そうなことを適当に書く2026"
 emoji: "🎈"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["poem"]
-published: false
+published: true
 publication_name: "kanmu_dev"
 ---
 
