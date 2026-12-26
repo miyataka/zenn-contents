@@ -4,6 +4,7 @@ emoji: "🎈"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["poem"]
 published: false
+publication_name: "kanmu_dev"
 ---
 
 はいこんにちは，カンムでEMをやっている[always_allokay](https://twitter.com/always_allokay)です．  
